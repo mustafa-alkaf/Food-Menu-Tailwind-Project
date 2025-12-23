@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700;800&display=swap');
+
+@import "tailwindcss";
+@import "tailwindcss" source("./");
+
+@theme {
+  --color-primary: #FF6363 ;
+  --color-secondary-100: #E2E2D5 ;
+  --color-secondary-200: #888883 ;
+  --font-nunito: 'Nunito', sans-serif;
+}
+
+@utility card {
+  @apply rounded-xl bg-white border border-gray-200 shadow-sm overflow-hidden relative transition-shadow duration-300;
+}
+
+@utility badge {
+  @apply absolute top-0 left-0 ml-2 mt-2 p-2 bg-secondary-100 text-secondary-200 text-xs uppercase font-bold rounded-full;
+}
+
+@utility btn {
+  @apply rounded-full py-2 px-3 uppercase text-xs font-bold tracking-wider cursor-pointer;
+}
